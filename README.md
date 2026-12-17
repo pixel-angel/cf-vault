@@ -1,16 +1,55 @@
-# React + Vite
+# ☕ CF Upsolve Vault
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal Competitive Programming mistake tracker built for Codeforces problem-solving.
 
-Currently, two official plugins are available:
+CF Upsolve Vault helps you keep track of problems you struggled with, understand recurring mistakes, and document the key takeaways so you don't repeat them.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Log Problems:** Save Codeforces problems along with their ratings.
+- **Mistake Categorization:** Classify mistakes into categories like Greedy Counterexample, Integer Overflow, Off-by-One / Bounds, DP State / Transition, and Graph / Edge Case.
+- **Takeaway Notes:** Record what went wrong and the key insight that helped solve the problem.
+- **Problem Archive:** Keep all your logged problems organized in one place.
+- **Status Tracking:** Separate pending and unsolved problems.
+- **Search:** Quickly find previously logged problems.
+- **Progress Overview:** Track your upsolving progress and identify your most frequent mistake patterns.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- CSS
+- HTML
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd YOUR_PROJECT_FOLDER
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 🎯 Why CF Upsolve Vault?
+
+Solving a problem is one thing. Understanding why you couldn't solve it is another.
+
+This project is built around a simple idea: **every wrong submission should leave behind a lesson.**
+
+Instead of letting missed problems disappear into your submission history, CF Upsolve Vault turns them into a personal learning archive.
+
+---
+
+Made with ☕ and a lot of wrong submissions.
